@@ -1,8 +1,9 @@
 # 🔧 PIET Research Incentive Claim System — Backend
 
-REST API server powering the **PIET Research Incentive Claim System**. Built with Express.js and MongoDB, it handles authentication, claim management, admin operations, file uploads, email notifications, and data backups.
+REST API server powering the **PIET Research Incentive Claim System** ([incentives.piet.co.in](https://incentives.piet.co.in)). Built with Express.js and MongoDB, it handles authentication, claim management, admin operations, file uploads, email notifications, and data backups.
 
-> **Production:** Hosted on Heroku
+> **Production Impact:** **₹15,00,000+ (₹15L+)** in research incentive claims processed in production.  
+> **Live App:** [https://incentives.piet.co.in](https://incentives.piet.co.in)
 
 ---
 
